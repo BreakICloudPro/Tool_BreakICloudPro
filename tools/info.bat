@@ -1,0 +1,2 @@
+ideviceinfo.exe
+pause

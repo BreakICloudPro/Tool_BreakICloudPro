@@ -1,0 +1,1 @@
+irecovery -v -q

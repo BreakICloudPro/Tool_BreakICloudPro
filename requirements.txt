@@ -1,0 +1,6 @@
+﻿PyQt5>=5.15.0
+requests>=2.28.0
+paramiko>=2.11.0
+scp>=0.14.0
+colorama>=0.4.6
+art>=5.9

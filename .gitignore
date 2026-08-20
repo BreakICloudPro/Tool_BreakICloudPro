@@ -1,0 +1,31 @@
+﻿# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Packaging & Build
+build/
+dist/
+*.spec.bak
+
+# Logs & temp files
+*.log
+local_test.db
+log.txt
+Backups/
+downloads.28.sqlitedb
+temp_meta.plist
+
+# Ramdisk packages (Larger than GitHub 100MB limit - users place them or download via link/release)
+ramdisks/*.zip
+ramdisks/*/*.img4
+ramdisks/*/*.bin
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
